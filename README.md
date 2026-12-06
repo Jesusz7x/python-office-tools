@@ -2,6 +2,10 @@
 
 Small local-first utilities for CSV quality checks, safe file operations, list reconciliation, and job application tracking. Python standard library only; synthetic examples, no cloud services.
 
+[Browser demo](https://jacobo-digital-lab-jesusz7x.vercel.app/demo/python-office-tools/) · [Portfolio](https://jacobo-digital-lab-jesusz7x.vercel.app/)
+
+This repository collects the standalone office utilities. See [REMOTECAREER-LAB](https://github.com/Jesusz7x/REMOTECAREER-LAB) for the wider workspace, including the sales dashboard, task API and QA lab.
+
 ## Requirements and tests
 
 Python 3.10+. Run `python3 -m unittest discover -s tests -v`.
